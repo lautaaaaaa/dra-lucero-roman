@@ -1,0 +1,90 @@
+{
+  "about-doctor": {
+    "src": "assets/img/about-doctor.jpg",
+    "title": "IT job 2",
+    "creator": "Hampton Roads Partnership",
+    "creator_url": "https://www.flickr.com/photos/39491352@N05",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/39491352@N05/5352232970",
+    "source": "flickr"
+  },
+  "tratamiento-labios": {
+    "src": "assets/img/tratamiento-labios.jpg",
+    "title": "Hyaluronic acid - Skin (50829198997)",
+    "creator": "Atlas of Medical Foreign Bodies",
+    "creator_url": "https://www.flickr.com/people/158161000@N04",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=99905496",
+    "source": "wikimedia"
+  },
+  "tratamiento-mesoterapia": {
+    "src": "assets/img/tratamiento-mesoterapia.jpg",
+    "title": "cream3",
+    "creator": "atercorv",
+    "creator_url": "https://www.flickr.com/photos/182475920@N08",
+    "license": "by-nc",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/182475920@N08/48187550267",
+    "source": "flickr"
+  },
+  "tratamiento-acido": {
+    "src": "assets/img/tratamiento-acido.jpg",
+    "title": "CREMA HIDRATANTE INTENSIVA Pieles secas a muy secas - INTENSIVE MOISTURISING CREAM Dry to very dry skins",
+    "creator": "skeyndor.oficial",
+    "creator_url": "https://www.flickr.com/photos/57794015@N05",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/57794015@N05/14615808311",
+    "source": "flickr"
+  },
+  "tratamiento-peeling": {
+    "src": "assets/img/tratamiento-peeling.jpg",
+    "title": "Slavic Peregrine Doll (5 of 12) (4234296680)",
+    "creator": "Flavio~",
+    "creator_url": "https://www.flickr.com/people/37873897@N06",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=146463151",
+    "source": "wikimedia"
+  },
+  "hero-bg": {
+    "src": "assets/img/hero-bg.jpg",
+    "title": "Prestige Suite Office Detail",
+    "creator": "Sofitel Dubai Downtown",
+    "creator_url": "https://www.flickr.com/photos/123325273@N07",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/123325273@N07/13867845065",
+    "source": "flickr"
+  },
+  "tratamiento-botox": {
+    "src": "assets/img/tratamiento-botox.jpg",
+    "title": "20180619 1633 - Clio's blue hair - Clio & Shasta - face mask - 35331606",
+    "creator": "Claire CJS",
+    "creator_url": "https://www.flickr.com/photos/31355686@N00",
+    "license": "by-nc-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/31355686@N00/47860091931",
+    "source": "flickr"
+  },
+  "tratamiento-armonizacion": {
+    "src": "assets/img/tratamiento-armonizacion.jpg",
+    "title": "20180619 1633 - Clio's blue hair - Clio & Shasta - face mask - 35331606",
+    "creator": "Claire CJS",
+    "creator_url": "https://www.flickr.com/photos/31355686@N00",
+    "license": "by-nc-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/31355686@N00/47860091931",
+    "source": "flickr"
+  }
+}
